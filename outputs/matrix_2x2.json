@@ -1,0 +1,40 @@
+{
+  "classifications": {
+    "age": "EPISTEMIC",
+    "female": "UNUSUAL",
+    "race_nh_black": "UNUSUAL",
+    "race_hispanic": "UNUSUAL",
+    "race_asian": "UNUSUAL",
+    "race_other": "UNUSUAL",
+    "education": "UNUSUAL",
+    "partnered": "UNUSUAL",
+    "poverty_ratio": "EPISTEMIC",
+    "bmi": "EPISTEMIC",
+    "waist_circ": "EPISTEMIC",
+    "systolic_bp": "EPISTEMIC",
+    "diastolic_bp": "EPISTEMIC",
+    "hba1c": "EPISTEMIC",
+    "total_cholesterol": "EPISTEMIC",
+    "hdl_cholesterol": "EPISTEMIC",
+    "hemoglobin": "EPISTEMIC",
+    "albumin": "EPISTEMIC",
+    "crp_log": "EPISTEMIC",
+    "sleep_hours": "EPISTEMIC",
+    "sleep_disorder": "EPISTEMIC",
+    "smoking_former": "UNUSUAL",
+    "smoking_current": "UNUSUAL",
+    "alcohol_any": "UNUSUAL",
+    "vigorous_activity": "UNUSUAL",
+    "diabetes": "UNUSUAL",
+    "heart_disease": "UNUSUAL",
+    "stroke": "UNUSUAL",
+    "cancer": "UNUSUAL",
+    "general_health": "EPISTEMIC"
+  },
+  "counts": {
+    "EPISTEMIC": 15,
+    "UNUSUAL": 15
+  },
+  "mcr_threshold": 0.0401352133512084,
+  "cdr": 0.041480820695807316
+}

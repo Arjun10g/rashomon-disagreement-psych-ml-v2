@@ -1,0 +1,1 @@
+{"boot_idx": 14, "error": "R(eps) too small", "f_star_class": "rf", "f_star_loss": 0.15168755265142198, "n_in_rashomon": 1, "n_models_trained": 400, "per_class": {"rf": 1}, "logreg_in_rashomon": false}

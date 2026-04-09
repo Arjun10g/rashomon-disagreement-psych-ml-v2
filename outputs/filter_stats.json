@@ -1,0 +1,32 @@
+{
+  "f_star_class": "xgb",
+  "f_star_loss": 0.2346276200225245,
+  "primary_epsilon": 0.02,
+  "n_in_rashomon": 144,
+  "epsilon_sensitivity": {
+    "0.02": {
+      "n_models": 144,
+      "per_class": {
+        "logreg": 32,
+        "rf": 34,
+        "xgb": 78
+      }
+    },
+    "0.05": {
+      "n_models": 473,
+      "per_class": {
+        "logreg": 40,
+        "rf": 155,
+        "xgb": 278
+      }
+    },
+    "0.1": {
+      "n_models": 625,
+      "per_class": {
+        "logreg": 42,
+        "rf": 193,
+        "xgb": 390
+      }
+    }
+  }
+}

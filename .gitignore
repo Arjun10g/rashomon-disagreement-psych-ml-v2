@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+{src,tests,data,outputs/
+data/*.pkl
+outputs/sobol_rashomon.pkl
+outputs/mcr_summary.pkl

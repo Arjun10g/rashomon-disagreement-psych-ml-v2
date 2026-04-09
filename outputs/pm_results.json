@@ -1,0 +1,18 @@
+{
+  "dev": {
+    "classification_disagreement_rate": 0.041480820695807316,
+    "mean_prediction_range": 0.10290410233785598,
+    "max_prediction_range": 0.5929073020815849,
+    "median_prediction_range": 0.06899266208887243,
+    "mean_prediction_std": 0.021263360075535153,
+    "n_models": 144
+  },
+  "test": {
+    "classification_disagreement_rate": 0.0374331550802139,
+    "mean_prediction_range": 0.10073898915473048,
+    "max_prediction_range": 0.46222122503647123,
+    "median_prediction_range": 0.06860024875983306,
+    "mean_prediction_std": 0.02064083530643041,
+    "n_models": 144
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "classifications": {
+    "age": "REPRESENTATIONAL",
+    "female": "STABLE",
+    "race_nh_black": "STABLE",
+    "race_hispanic": "STABLE",
+    "race_asian": "STABLE",
+    "race_other": "STABLE",
+    "education": "STABLE",
+    "partnered": "STABLE",
+    "poverty_ratio": "REPRESENTATIONAL",
+    "bmi": "REPRESENTATIONAL",
+    "waist_circ": "REPRESENTATIONAL",
+    "systolic_bp": "REPRESENTATIONAL",
+    "diastolic_bp": "REPRESENTATIONAL",
+    "hba1c": "REPRESENTATIONAL",
+    "total_cholesterol": "REPRESENTATIONAL",
+    "hdl_cholesterol": "REPRESENTATIONAL",
+    "hemoglobin": "REPRESENTATIONAL",
+    "albumin": "REPRESENTATIONAL",
+    "crp_log": "REPRESENTATIONAL",
+    "sleep_hours": "REPRESENTATIONAL",
+    "sleep_disorder": "REPRESENTATIONAL",
+    "smoking_former": "STABLE",
+    "smoking_current": "STABLE",
+    "alcohol_any": "STABLE",
+    "vigorous_activity": "STABLE",
+    "diabetes": "STABLE",
+    "heart_disease": "STABLE",
+    "stroke": "STABLE",
+    "cancer": "STABLE",
+    "general_health": "REPRESENTATIONAL"
+  },
+  "counts": {
+    "STABLE": 15,
+    "REPRESENTATIONAL": 15,
+    "UNUSUAL": 0,
+    "EPISTEMIC": 0
+  },
+  "mcr_threshold": 0.04013521335120835,
+  "cdr_threshold": 0.005,
+  "global_cdr": 0.0423728813559322
+}

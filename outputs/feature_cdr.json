@@ -1,0 +1,307 @@
+{
+  "global_cdr": 0.0423728813559322,
+  "per_feature": {
+    "age": {
+      "cdr_mean": 0.0028991971454058875,
+      "cdr_any": 0.038135593220338986,
+      "mean_pred_diff": 0.01607604402479654,
+      "max_pred_diff": 0.158440551143105,
+      "median_pred_diff": 0.008441388352677498,
+      "n_high": 106,
+      "n_low": 107,
+      "median_mr_threshold": 1.0375432710065526
+    },
+    "female": {
+      "cdr_mean": 0.003345227475468332,
+      "cdr_any": 0.040365744870651206,
+      "mean_pred_diff": 0.012222936947205942,
+      "max_pred_diff": 0.17273561810781768,
+      "median_pred_diff": 0.005641627090934999,
+      "n_high": 106,
+      "n_low": 107,
+      "median_mr_threshold": 1.007341689512816
+    },
+    "race_nh_black": {
+      "cdr_mean": 0.004906333630686887,
+      "cdr_any": 0.04081177520071365,
+      "mean_pred_diff": 0.012484417771359344,
+      "max_pred_diff": 0.16106656199795621,
+      "median_pred_diff": 0.0066857099871713895,
+      "n_high": 106,
+      "n_low": 107,
+      "median_mr_threshold": 1.0024095271752729
+    },
+    "race_hispanic": {
+      "cdr_mean": 0.003568242640499554,
+      "cdr_any": 0.036574487065120426,
+      "mean_pred_diff": 0.01648643939265848,
+      "max_pred_diff": 0.15223379000240053,
+      "median_pred_diff": 0.008900083081673381,
+      "n_high": 106,
+      "n_low": 107,
+      "median_mr_threshold": 1.0004509344365995
+    },
+    "race_asian": {
+      "cdr_mean": 0.0022301516503122213,
+      "cdr_any": 0.034344335414808205,
+      "mean_pred_diff": 0.010053031037945519,
+      "max_pred_diff": 0.10440739714479863,
+      "median_pred_diff": 0.005155238206006409,
+      "n_high": 106,
+      "n_low": 107,
+      "median_mr_threshold": 1.0000018011136746
+    },
+    "race_other": {
+      "cdr_mean": 0.002007136485280999,
+      "cdr_any": 0.035905441570026765,
+      "mean_pred_diff": 0.01034807913753646,
+      "max_pred_diff": 0.1035589617440873,
+      "median_pred_diff": 0.0055485475845573964,
+      "n_high": 106,
+      "n_low": 107,
+      "median_mr_threshold": 1.0003184873910858
+    },
+    "education": {
+      "cdr_mean": 0.003568242640499554,
+      "cdr_any": 0.0383586083853702,
+      "mean_pred_diff": 0.01518517121460274,
+      "max_pred_diff": 0.1324499191284041,
+      "median_pred_diff": 0.008043716769390695,
+      "n_high": 106,
+      "n_low": 107,
+      "median_mr_threshold": 1.004141784529945
+    },
+    "partnered": {
+      "cdr_mean": 0.0031222123104371097,
+      "cdr_any": 0.041480820695807316,
+      "mean_pred_diff": 0.01103412334206727,
+      "max_pred_diff": 0.1430037681470157,
+      "median_pred_diff": 0.005089521358470222,
+      "n_high": 106,
+      "n_low": 107,
+      "median_mr_threshold": 1.0034028831563855
+    },
+    "poverty_ratio": {
+      "cdr_mean": 0.003568242640499554,
+      "cdr_any": 0.03635147190008921,
+      "mean_pred_diff": 0.01703689787897553,
+      "max_pred_diff": 0.14936703475075805,
+      "median_pred_diff": 0.00937716833880874,
+      "n_high": 106,
+      "n_low": 107,
+      "median_mr_threshold": 1.0416714498493682
+    },
+    "bmi": {
+      "cdr_mean": 0.0028991971454058875,
+      "cdr_any": 0.039250669045495096,
+      "mean_pred_diff": 0.015563238711140173,
+      "max_pred_diff": 0.1426947963100408,
+      "median_pred_diff": 0.007960633844684487,
+      "n_high": 106,
+      "n_low": 107,
+      "median_mr_threshold": 1.011684596463738
+    },
+    "waist_circ": {
+      "cdr_mean": 0.0028991971454058875,
+      "cdr_any": 0.039473684210526314,
+      "mean_pred_diff": 0.01541962241797137,
+      "max_pred_diff": 0.13785180931863789,
+      "median_pred_diff": 0.007939331632907836,
+      "n_high": 106,
+      "n_low": 107,
+      "median_mr_threshold": 1.010368533390364
+    },
+    "systolic_bp": {
+      "cdr_mean": 0.0022301516503122213,
+      "cdr_any": 0.039250669045495096,
+      "mean_pred_diff": 0.009443809822816712,
+      "max_pred_diff": 0.09380155608649682,
+      "median_pred_diff": 0.004354073679434026,
+      "n_high": 106,
+      "n_low": 107,
+      "median_mr_threshold": 1.0192761578233358
+    },
+    "diastolic_bp": {
+      "cdr_mean": 0.0024531668153434435,
+      "cdr_any": 0.038804638715432646,
+      "mean_pred_diff": 0.009395088105192533,
+      "max_pred_diff": 0.09353757738586888,
+      "median_pred_diff": 0.0044950811726309475,
+      "n_high": 106,
+      "n_low": 107,
+      "median_mr_threshold": 1.011867048097744
+    },
+    "hba1c": {
+      "cdr_mean": 0.0031222123104371097,
+      "cdr_any": 0.0383586083853702,
+      "mean_pred_diff": 0.016533577563423673,
+      "max_pred_diff": 0.15861524027184104,
+      "median_pred_diff": 0.008640475797504734,
+      "n_high": 106,
+      "n_low": 107,
+      "median_mr_threshold": 1.0081266267128604
+    },
+    "total_cholesterol": {
+      "cdr_mean": 0.0026761819803746653,
+      "cdr_any": 0.03902765388046387,
+      "mean_pred_diff": 0.01565567016265048,
+      "max_pred_diff": 0.15397282898913922,
+      "median_pred_diff": 0.007974676810186047,
+      "n_high": 106,
+      "n_low": 107,
+      "median_mr_threshold": 1.0098874035771832
+    },
+    "hdl_cholesterol": {
+      "cdr_mean": 0.0031222123104371097,
+      "cdr_any": 0.03858162355040143,
+      "mean_pred_diff": 0.016480355700474746,
+      "max_pred_diff": 0.15541139698529602,
+      "median_pred_diff": 0.008691676315017265,
+      "n_high": 106,
+      "n_low": 107,
+      "median_mr_threshold": 1.0071890224211153
+    },
+    "hemoglobin": {
+      "cdr_mean": 0.0031222123104371097,
+      "cdr_any": 0.039250669045495096,
+      "mean_pred_diff": 0.015410569549513396,
+      "max_pred_diff": 0.15124826132266522,
+      "median_pred_diff": 0.0077067163254053075,
+      "n_high": 106,
+      "n_low": 107,
+      "median_mr_threshold": 1.0064659209656048
+    },
+    "albumin": {
+      "cdr_mean": 0.003345227475468332,
+      "cdr_any": 0.03902765388046387,
+      "mean_pred_diff": 0.01500409437421695,
+      "max_pred_diff": 0.15226464202813916,
+      "median_pred_diff": 0.007354813592771004,
+      "n_high": 106,
+      "n_low": 107,
+      "median_mr_threshold": 1.0061420752002739
+    },
+    "crp_log": {
+      "cdr_mean": 0.0028991971454058875,
+      "cdr_any": 0.03902765388046387,
+      "mean_pred_diff": 0.01666808600823164,
+      "max_pred_diff": 0.15971440522699612,
+      "median_pred_diff": 0.008693530425825245,
+      "n_high": 106,
+      "n_low": 107,
+      "median_mr_threshold": 1.016894612243112
+    },
+    "sleep_hours": {
+      "cdr_mean": 0.0031222123104371097,
+      "cdr_any": 0.03902765388046387,
+      "mean_pred_diff": 0.01611193835358708,
+      "max_pred_diff": 0.15114251105771256,
+      "median_pred_diff": 0.008469458423238593,
+      "n_high": 106,
+      "n_low": 107,
+      "median_mr_threshold": 1.0182841880832776
+    },
+    "sleep_disorder": {
+      "cdr_mean": 0.003568242640499554,
+      "cdr_any": 0.03746654772524532,
+      "mean_pred_diff": 0.016832039101714245,
+      "max_pred_diff": 0.14534453347415777,
+      "median_pred_diff": 0.009452260896149804,
+      "n_high": 106,
+      "n_low": 107,
+      "median_mr_threshold": 1.1692656854605812
+    },
+    "smoking_former": {
+      "cdr_mean": 0.001784121320249777,
+      "cdr_any": 0.038804638715432646,
+      "mean_pred_diff": 0.008666947406533464,
+      "max_pred_diff": 0.08439094194003216,
+      "median_pred_diff": 0.0041802958192089365,
+      "n_high": 106,
+      "n_low": 107,
+      "median_mr_threshold": 1.0004957043335105
+    },
+    "smoking_current": {
+      "cdr_mean": 0.0031222123104371097,
+      "cdr_any": 0.038135593220338986,
+      "mean_pred_diff": 0.015655845181069983,
+      "max_pred_diff": 0.1457378013923083,
+      "median_pred_diff": 0.008251490434088403,
+      "n_high": 106,
+      "n_low": 107,
+      "median_mr_threshold": 1.0066027863153846
+    },
+    "alcohol_any": {
+      "cdr_mean": 0.00423728813559322,
+      "cdr_any": 0.03858162355040143,
+      "mean_pred_diff": 0.01020631488089085,
+      "max_pred_diff": 0.12738921522839108,
+      "median_pred_diff": 0.005092469061809721,
+      "n_high": 106,
+      "n_low": 107,
+      "median_mr_threshold": 1.0000528796380819
+    },
+    "vigorous_activity": {
+      "cdr_mean": 0.00423728813559322,
+      "cdr_any": 0.03858162355040143,
+      "mean_pred_diff": 0.01154304384655295,
+      "max_pred_diff": 0.13611153685055605,
+      "median_pred_diff": 0.005811330794365847,
+      "n_high": 106,
+      "n_low": 107,
+      "median_mr_threshold": 1.006707716216396
+    },
+    "diabetes": {
+      "cdr_mean": 0.00423728813559322,
+      "cdr_any": 0.03991971454058876,
+      "mean_pred_diff": 0.010093524045522297,
+      "max_pred_diff": 0.12087182625194642,
+      "median_pred_diff": 0.005040879894537954,
+      "n_high": 106,
+      "n_low": 107,
+      "median_mr_threshold": 1.0029140406499788
+    },
+    "heart_disease": {
+      "cdr_mean": 0.0031222123104371097,
+      "cdr_any": 0.03724353256021409,
+      "mean_pred_diff": 0.012386117897953658,
+      "max_pred_diff": 0.10906862592539915,
+      "median_pred_diff": 0.007190947192822601,
+      "n_high": 101,
+      "n_low": 112,
+      "median_mr_threshold": 1.0
+    },
+    "stroke": {
+      "cdr_mean": 0.0022301516503122213,
+      "cdr_any": 0.038804638715432646,
+      "mean_pred_diff": 0.008984133763385358,
+      "max_pred_diff": 0.11428371728621531,
+      "median_pred_diff": 0.004338973319075292,
+      "n_high": 106,
+      "n_low": 107,
+      "median_mr_threshold": 1.0012641288217865
+    },
+    "cancer": {
+      "cdr_mean": 0.0028991971454058875,
+      "cdr_any": 0.03501338090990187,
+      "mean_pred_diff": 0.014308610088242617,
+      "max_pred_diff": 0.11808263391268128,
+      "median_pred_diff": 0.008084533506321346,
+      "n_high": 91,
+      "n_low": 122,
+      "median_mr_threshold": 1.0000000000000002
+    },
+    "general_health": {
+      "cdr_mean": 0.002007136485280999,
+      "cdr_any": 0.038135593220338986,
+      "mean_pred_diff": 0.011826040102472917,
+      "max_pred_diff": 0.13077650661963483,
+      "median_pred_diff": 0.006085010111288489,
+      "n_high": 106,
+      "n_low": 107,
+      "median_mr_threshold": 1.0974016901885866
+    }
+  },
+  "n_models_in_rashomon": 213,
+  "epsilon": 0.02
+}
